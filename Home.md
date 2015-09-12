@@ -22,7 +22,7 @@ Matakuliah ini menjelaskan tentang tatacara membangun aplikasi web yang bersifat
 2. Install git software (Git Bash dan Git GUI)
 3. Jalankan 'Git Bash'
 
-### Menylain folder/repository dari github
+### Menyalin folder/repository dari GITHUB.COM
 1. Buat direktori/folder kerja (`$mkdir mywork`)
 2. Buka folder kerja (`$cd mywork`)
 3. Menyalin/COPY project dari GITHUB.COM (`$git clone http://github.com/[NIM]/[nama repository]`)
