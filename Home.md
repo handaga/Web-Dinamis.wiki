@@ -6,11 +6,11 @@ Matakuliah ini menjelaskan tentang tatacara membangun aplikasi web yang bersifat
 2. Mahasiswa mampu membuat aplikasi web dinamis sederhana menggunakan PHP, MySQL, JavaScript, CSS, and HTML5.
 
 ## Penilaian
-Ujian Akhir : 40%
-Ujian Mid Semester : 30%
-Tugas : 30% (bisa terdiri dari beberapa tugas)
+* Ujian Akhir : 40%
+* Ujian Mid Semester : 30%
+* Tugas : 30% (bisa terdiri dari beberapa tugas)
 
 ## Pustaka
-1. Robin Nixon, Learning PHP, MySQL, JavaScript,CSS & HTML5: Fourth Edition,  O'Reilly, USA, 2014, [ebooks](http://it-ebooks.info/book/4681/)
+1. Robin Nixon, **Learning PHP, MySQL, JavaScript,CSS & HTML5: Fourth Edition**,  O'Reilly, USA, 2014, [ebooks](http://it-ebooks.info/book/4681/)
 2. [web tutorials - W3School](http://www.w3schools.com/)
 3. [web tutorials - Tutorialspoint](http://www.tutorialspoint.com/) 
